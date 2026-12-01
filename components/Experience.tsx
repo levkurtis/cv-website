@@ -17,8 +17,17 @@ const experiences: Job[] = [
     company: 'Accenture',
     roles: [
       {
+        title: 'Solution Architect (Databricks)',
+        period: '10/2026 – Current',
+        description: 'Financial-sector IT Provider.',
+        achievements: [
+        'Own AWS target-state architecture for Azure-to-AWS Databricks migration (24 environments, 23 CI/CD repos).',
+        'Own source architecture and permissions documentation, security control mapping, and access provisioning for 20+ person offshore team.'
+        ],
+      },
+      {
         title: 'Data Migration Stream Lead',
-        period: '06/2026 – Current',
+        period: '06/2026 – 10/2026',
         description: 'Nordic energy company ERP migration.',
         achievements: [
           'Lead Dynamics 365 data migration workstream as liaison between client and oﬀshore ETL team.',
@@ -31,7 +40,7 @@ const experiences: Job[] = [
       {
         title: 'Team Lead',
         period: '01/2025 – 05/2026',
-        description: 'Large-scale public sector data initiative, leading a team of 3 consultants.',
+        description: 'Large-scale publicsector data initiative, leading a team of 3 consultants.',
         achievements: [
           'Lead team of 3 consultants, responsible for delivery, onboarding, and professional development.',
           'Own delivery of dashboards, data analyses, and data quality eﬀorts, aligning legal, technical, and business stakeholders.',

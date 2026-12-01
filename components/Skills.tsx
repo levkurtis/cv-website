@@ -10,6 +10,9 @@ export const skillCategories: SkillCategory[] = [
       'SQL',
       'Python (pandas, numpy, matplotlib)',
       'Databricks',
+      'Azure',
+      'DevOps',
+      'AWS',
       'Data Analysis',
       'Automation',
       'Power BI',
@@ -29,7 +32,6 @@ export const skillCategories: SkillCategory[] = [
     title: 'Delivery & Project Management',
     skills: [
       'Agile Delivery',
-      'Azure DevOps',
       'JIRA',
       'PI Planning',
       'SAFe',
